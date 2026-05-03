@@ -32,14 +32,13 @@ Sistema desktop desenvolvido em C++ com Qt para controle de produtos e estoque.
 ##  Prints do sistema
 
 ###  Login
-![Login](Screenshots/login.png)
+![Login](StockFlowDesktop/Screenshots/login.png)
 
 ###  Dashboard
-![Dashboard](Screenshots/dashboard.png)
+![Dashboard](StockFlowDesktop/Screenshots/dashboard.png)
 
 ###  Produtos
-![Produtos](Screenshots/produtos.png)
-
+![Produtos](StockFlowDesktop/Screenshots/produtos.png)
 ---
 
 ##  Como executar
