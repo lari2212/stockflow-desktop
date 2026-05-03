@@ -39,6 +39,15 @@ Sistema desktop desenvolvido em C++ com Qt para controle de produtos e estoque.
 
 ###  Produtos
 ![Produtos](StockFlowDesktop/Screenshots/produtos.png)
+
+### Cadastro de produto
+![Cadastro](StockFlowDesktop/Screenshots/produto_cadastrado.png)
+
+### Atualização de produto
+![Atualizar](StockFlowDesktop/Screenshots/produto_atualizado.png)
+
+### Exclusão de produto
+![Excluir](StockFlowDesktop/Screenshots/produto_excluido.png)
 ---
 
 ##  Como executar
